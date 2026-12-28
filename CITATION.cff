@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Verwijs naar deze handleiding met onderstaande gegevens."
+title: "Gabba Gabba Git: Git en GitHub voor data- en informatiemanagers"
+authors:
+  - given-names: Joop
+    family-names: Vanderheiden
+repository-code: "https://github.com/jolietjakeblues/Gabba-Gabba-Git"
+url: "https://jolietjakeblues.github.io/Gabba-Gabba-Git/"
+license: CC-BY-4.0
+keywords:
+  - git
+  - github
+  - linked data
+  - SKOS
+  - SHACL
+  - versiebeheer

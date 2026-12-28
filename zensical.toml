@@ -3,6 +3,7 @@ site_name = "Gabba Gabba Git"
 site_description = "Git en GitHub voor data- en informatiemanagers"
 site_url = "https://jolietjakeblues.github.io/Gabba-Gabba-Git/"
 repo_url = "https://github.com/jolietjakeblues/Gabba-Gabba-Git"
+edit_uri = "edit/main/docs/"
 nav = [
   { "Home" = "index.md" },
   { "Basis" = "basis.md" },
@@ -32,9 +33,20 @@ nav = [
     { "13 Kwaliteit en verantwoording" = "naslagwerk/deel-b/13-kwaliteit-en-verantwoording.md" },
     { "14 Dit naslagwerk als repository" = "naslagwerk/deel-b/14-dit-naslagwerk-als-repository.md" },
     { "Spiekbriefje, woordenlijst en bronnen" = "naslagwerk/naslag.md" },
+    { "Kies je route" = "naslagwerk/extra/kies-je-route.md" },
+    { "Git met knoppen" = "naslagwerk/extra/git-met-knoppen.md" },
+    { "Ik heb iets verkeerd gedaan, wat nu?" = "naslagwerk/extra/wat-nu.md" },
+    { "Veelgemaakte fouten" = "naslagwerk/extra/veelgemaakte-fouten.md" },
+    { "Grote bestanden en dumps" = "naslagwerk/extra/grote-bestanden.md" },
+    { "Vertrouwelijke gegevens" = "naslagwerk/extra/vertrouwelijke-gegevens.md" },
+    { "Thesauri naast een beheertool" = "naslagwerk/extra/termennetwerk-en-poolparty.md" },
+    { "Semantische diffs" = "naslagwerk/extra/semantische-diffs.md" },
+    { "Eindopdracht" = "naslagwerk/extra/eindopdracht.md" },
+    { "Quiz per deel" = "naslagwerk/extra/quiz.md" },
     { "Oefening: mergeconflict in Turtle" = "naslagwerk/oefeningen/mergeconflict-in-turtle.md" },
     { "Besluit 0001 Gebruik Zensical" = "naslagwerk/besluiten/0001-gebruik-zensical.md" }
   ] }
 ]
 [project.theme]
 language = "nl"
+features = ["content.action.edit", "navigation.top"]

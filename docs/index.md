@@ -14,6 +14,6 @@ Deze handleiding leert je Git en GitHub gebruiken voor thesauri, datasets, ontol
 4. [Werk samen via branches en pull requests](samenwerken.md).
 5. [Pas Git toe op linked data](linked-data.md).
 
-Wil je dieper? Het [naslagwerk](naslagwerk/index.md) heeft per onderwerp een hoofdstuk met voorbeeldcommando's, verwachte uitvoer en oefeningen.
+Wil je dieper? Het [naslagwerk](naslagwerk/index.md) heeft per onderwerp een hoofdstuk met voorbeeldcommando's, verwachte uitvoer en oefeningen. Weet je niet waar je moet beginnen? [Kies je route](naslagwerk/extra/kies-je-route.md). Is er iets misgegaan? Lees [wat nu](naslagwerk/extra/wat-nu.md).
 
 Gebruik voor oefeningen uitsluitend fictieve gegevens. Deze handleiding wordt zelf beheerd met Git: de geschiedenis van het project is een praktijkvoorbeeld.

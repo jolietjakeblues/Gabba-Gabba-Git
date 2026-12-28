@@ -1,0 +1,26 @@
+# Verplaats dit bestand naar .github/workflows/controle.yml om het te activeren.
+name: Controleer de website
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  bouw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install zensical
+      - run: zensical build --strict
+      - name: Test de voorbeelden uit hoofdstuk 1 en 2
+        run: python examples/erfgoedlab/controle/test-oefeningen.py
+      - name: Controleer de voorbeeldbestanden
+        run: |
+          python -m pip install rdflib pyshacl
+          python examples/erfgoedlab/controle/syntaxis.py
+          pyshacl --allow-warnings -s examples/erfgoedlab/shapes/concept-shape.ttl examples/erfgoedlab/thesaurus/ambachten.ttl

@@ -13,6 +13,8 @@ Een fictieve oefenrepository bij de handleiding [Gabba Gabba Git](https://joliet
 | `queries/` | SPARQL-queries |
 | `bronnen/ambachten.csv` en `etl/csv_naar_ttl.py` | Brongegevens en script dat ze omzet naar Turtle |
 | `controle/syntaxis.py` | Controleert of alle `.ttl`- en `.trig`-bestanden te lezen zijn |
+| `controle/rdf-diff.py` | Vergelijkt twee RDF-bestanden op betekenis |
+| `controle/test-oefeningen.py` | Test de voorbeelden uit hoofdstuk 1 en 2 met echte Git-uitvoer |
 | `oefeningen/maak-conflict.py` | Maakt een oefenrepository met een mergeconflict |
 | `dot-github/workflows/valideer.yml` | Automatische controle. Hernoem `dot-github` naar `.github` |
 

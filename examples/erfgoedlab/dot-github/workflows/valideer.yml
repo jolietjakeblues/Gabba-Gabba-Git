@@ -18,3 +18,5 @@ jobs:
         run: python controle/syntaxis.py
       - name: Valideer tegen de shapes
         run: pyshacl --allow-warnings -s shapes/concept-shape.ttl thesaurus/ambachten.ttl
+      - name: Test de voorbeelden uit het naslagwerk
+        run: python controle/test-oefeningen.py

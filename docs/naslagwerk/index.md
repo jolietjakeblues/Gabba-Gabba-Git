@@ -102,6 +102,20 @@ Dit naslagwerk gebruikt de Git-workflowprent als basis. Een paar onderdelen op d
 | Een commit krijgt een uniek SHA-ID | Een commit krijgt een hash, standaard SHA-1 van 40 tekens. Je werkt meestal met de eerste 7. |
 | `git clone` kopieert een repository | Het kopieert ook de volledige geschiedenis, stelt `origin` in en haalt de standaardbranch uit. |
 
+## Meer
+
+- [Kies je route](extra/kies-je-route.md)
+- [Git met knoppen](extra/git-met-knoppen.md)
+- [Ik heb iets verkeerd gedaan, wat nu?](extra/wat-nu.md)
+- [Veelgemaakte fouten](extra/veelgemaakte-fouten.md)
+- [Grote bestanden en dumps](extra/grote-bestanden.md)
+- [Vertrouwelijke gegevens](extra/vertrouwelijke-gegevens.md)
+- [Thesauri naast een beheertool](extra/termennetwerk-en-poolparty.md)
+- [Semantische diffs](extra/semantische-diffs.md)
+- [Oefening: mergeconflict in Turtle](oefeningen/mergeconflict-in-turtle.md)
+- [Eindopdracht](extra/eindopdracht.md)
+- [Quiz per deel](extra/quiz.md)
+
 ## Inhoud
 
 - [Deel A: Git en GitHub](deel-a/index.md)

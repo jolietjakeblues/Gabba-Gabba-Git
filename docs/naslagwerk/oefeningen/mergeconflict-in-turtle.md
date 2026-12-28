@@ -12,7 +12,7 @@ In RDF is dit extra gevaarlijk. Git leest tekstregels, geen triples. Als je een 
 
 ## Voorbereiding
 
-Je hebt de map `erfgoedlab` nodig uit `examples/erfgoedlab` en Python met `rdflib`.
+Je hebt een kopie van het sjabloon [erfgoedlab](https://github.com/jolietjakeblues/erfgoedlab) nodig en Python met `rdflib`. Maak een kopie met "Use this template" op GitHub en clone die. Noem de map `erfgoedlab` of pas het commando hieronder aan.
 
 ```
 python -m pip install rdflib

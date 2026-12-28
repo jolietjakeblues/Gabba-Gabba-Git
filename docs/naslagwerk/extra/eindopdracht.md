@@ -5,7 +5,7 @@ Je doorloopt de hele keten: een concept toevoegen, een controle laten falen, rep
 ## Wat je nodig hebt
 
 - Git, Python en `pip install rdflib pyshacl`.
-- Een eigen kopie van [`examples/erfgoedlab`](https://github.com/jolietjakeblues/Gabba-Gabba-Git/tree/main/examples/erfgoedlab) als repository op GitHub.
+- Een eigen kopie van het sjabloon [erfgoedlab](https://github.com/jolietjakeblues/erfgoedlab). Kies op GitHub "Use this template", Create a new repository.
 - Een tweede persoon voor de review, of een eigen tweede account.
 
 ## Stap 1: maak een branch

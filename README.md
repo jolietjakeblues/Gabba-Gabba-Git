@@ -21,7 +21,7 @@ Je beheert thesauri, datasets, ontologieën of documentatie en wilt kunnen zien 
 | [Kies je route](docs/naslagwerk/extra/kies-je-route.md) | Welke hoofdstukken bij jouw rol passen |
 | [Eindopdracht](docs/naslagwerk/extra/eindopdracht.md) | Een concept toevoegen, een controle laten falen, repareren, reviewen en publiceren |
 | [Mergeconflict in Turtle](docs/naslagwerk/oefeningen/mergeconflict-in-turtle.md) | Een conflict veroorzaken en oplossen |
-| [`examples/erfgoedlab`](examples/erfgoedlab) | Sjabloonrepository met thesaurus, shapes, ontologie, queries, ETL en controles |
+| [`erfgoedlab`](https://github.com/jolietjakeblues/erfgoedlab) | Sjabloonrepository met thesaurus, shapes, ontologie, queries, ETL en controles. Kies "Use this template". |
 
 ## Beginnen
 
@@ -34,9 +34,11 @@ Kies een route:
 
 ## Oefenen met de sjabloonrepository
 
+Maak je eigen kopie van [erfgoedlab](https://github.com/jolietjakeblues/erfgoedlab) met de knop "Use this template" op GitHub, of met `gh`:
+
 ```bash
-git clone https://github.com/jolietjakeblues/Gabba-Gabba-Git.git
-cd Gabba-Gabba-Git/examples/erfgoedlab
+gh repo create mijn-erfgoedlab --template jolietjakeblues/erfgoedlab --public --clone
+cd mijn-erfgoedlab
 python -m pip install -r requirements.txt
 python controle/syntaxis.py
 pyshacl --allow-warnings -s shapes/concept-shape.ttl thesaurus/ambachten.ttl

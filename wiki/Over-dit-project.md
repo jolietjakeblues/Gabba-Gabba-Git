@@ -12,7 +12,7 @@ Gabba Gabba Git leert Git en GitHub aan mensen die thesauri, linked data, ontolo
 ## Onderdelen
 
 - [Handleiding en naslagwerk](https://jolietjakeblues.github.io/Gabba-Gabba-Git/)
-- [Sjabloonrepository erfgoedlab](https://github.com/jolietjakeblues/Gabba-Gabba-Git/tree/main/examples/erfgoedlab)
+- [Sjabloonrepository erfgoedlab](https://github.com/jolietjakeblues/erfgoedlab)
 - [Issues en project](https://github.com/jolietjakeblues/Gabba-Gabba-Git/issues)
 
 ## Status

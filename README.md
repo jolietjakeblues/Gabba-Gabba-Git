@@ -4,6 +4,8 @@ Git en GitHub voor data- en informatiemanagers. Praktisch versiebeheer, samenwer
 
 [Start de handleiding](docs/index.md). Alle voorbeelden bevatten fictieve data.
 
+Het [naslagwerk](docs/naslagwerk/index.md) bevat 14 hoofdstukken met voorbeeldcommando's, verwachte uitvoer en oefeningen, van Git-basis tot SPARQL, SKOS, SHACL, ReSpec en ETL.
+
 ## Lokaal draaien
 
 ```bash

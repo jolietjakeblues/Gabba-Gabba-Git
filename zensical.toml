@@ -12,7 +12,28 @@ nav = [
   { "Herstellen" = "herstellen.md" },
   { "Linked data" = "linked-data.md" },
   { "Oefeningen" = "oefeningen.md" },
-  { "Cheatsheet" = "cheatsheet.md" }
+  { "Cheatsheet" = "cheatsheet.md" },
+  { "Naslagwerk" = [
+    { "Overzicht" = "naslagwerk/index.md" },
+    { "Deel A, Git en GitHub" = "naslagwerk/deel-a/index.md" },
+    { "1 Repository inrichten" = "naslagwerk/deel-a/01-repository-inrichten.md" },
+    { "2 Wijzigingen vastleggen" = "naslagwerk/deel-a/02-wijzigingen-vastleggen.md" },
+    { "3 Geschiedenis en verschillen" = "naslagwerk/deel-a/03-geschiedenis-en-verschillen.md" },
+    { "4 Branches en merges" = "naslagwerk/deel-a/04-branches-en-merges.md" },
+    { "5 Samenwerken op GitHub" = "naslagwerk/deel-a/05-samenwerken-op-github.md" },
+    { "Deel B, Linked data in de praktijk" = "naslagwerk/deel-b/index.md" },
+    { "6 SPARQL-queries" = "naslagwerk/deel-b/06-sparql-queries.md" },
+    { "7 SKOS-thesauri" = "naslagwerk/deel-b/07-skos-thesauri.md" },
+    { "8 RDF, Turtle en TriG" = "naslagwerk/deel-b/08-rdf-turtle-en-trig.md" },
+    { "9 Ontologieën en SHACL" = "naslagwerk/deel-b/09-ontologieen-en-shacl.md" },
+    { "10 ReSpec-documentatie" = "naslagwerk/deel-b/10-respec-documentatie.md" },
+    { "11 ETL-scripts" = "naslagwerk/deel-b/11-etl-scripts.md" },
+    { "12 Markdown-documentatie" = "naslagwerk/deel-b/12-markdown-documentatie.md" },
+    { "13 Kwaliteit en verantwoording" = "naslagwerk/deel-b/13-kwaliteit-en-verantwoording.md" },
+    { "14 Dit naslagwerk als repository" = "naslagwerk/deel-b/14-dit-naslagwerk-als-repository.md" },
+    { "Spiekbriefje, woordenlijst en bronnen" = "naslagwerk/naslag.md" },
+    { "Besluit 0001 Gebruik Zensical" = "naslagwerk/besluiten/0001-gebruik-zensical.md" }
+  ] }
 ]
 [project.theme]
 language = "nl"

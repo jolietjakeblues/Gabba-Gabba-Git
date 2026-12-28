@@ -1,0 +1,20 @@
+name: Valideer linked data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  shacl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Controleer de syntaxis
+        run: python controle/syntaxis.py
+      - name: Valideer tegen de shapes
+        run: pyshacl --allow-warnings -s shapes/concept-shape.ttl thesaurus/ambachten.ttl

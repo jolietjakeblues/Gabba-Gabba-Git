@@ -1,0 +1,8 @@
+@prefix ex:   <https://example.org/ambachten/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+
+ex:graph-objecten {
+    ex:object-1 a ex:Voorwerp ;
+        dct:title "Smidse gereedschapskist"@nl ;
+        ex:vervaardigdDoor ex:smid .
+}

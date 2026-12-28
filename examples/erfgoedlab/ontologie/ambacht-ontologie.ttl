@@ -1,0 +1,15 @@
+@prefix ex:   <https://example.org/ambachten/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://example.org/ambachten/ontologie> a owl:Ontology ;
+    rdfs:label "Ambachtontologie (fictief)"@nl .
+
+ex:Voorwerp a owl:Class ;
+    rdfs:label "Voorwerp"@nl .
+
+ex:vervaardigdDoor a owl:ObjectProperty ;
+    rdfs:label "vervaardigd door"@nl ;
+    rdfs:domain ex:Voorwerp ;
+    rdfs:range skos:Concept .

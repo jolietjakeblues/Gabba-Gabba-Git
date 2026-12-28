@@ -1,0 +1,33 @@
+@prefix ex:   <https://example.org/ambachten/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+
+ex:schema a skos:ConceptScheme ;
+    dct:title "Thesaurus Ambachten (fictief)"@nl .
+
+ex:smid a skos:Concept ;
+    skos:inScheme ex:schema ;
+    skos:prefLabel "smid"@nl ;
+    skos:altLabel "hoefsmid"@nl ;
+    skos:definition "Ambachtsman die metaal verhit en bewerkt."@nl ;
+    skos:broader ex:metaalbewerker .
+
+ex:metaalbewerker a skos:Concept ;
+    skos:inScheme ex:schema ;
+    skos:prefLabel "metaalbewerker"@nl ;
+    skos:definition "Iemand die metaal bewerkt tot gebruiksvoorwerpen."@nl ;
+    skos:narrower ex:smid .
+
+ex:wagenmaker a skos:Concept ;
+    skos:inScheme ex:schema ;
+    skos:prefLabel "wagenmaker"@nl ;
+    skos:definition "Ambachtsman die wagens en karren bouwt."@nl .
+
+ex:timmerman a skos:Concept ;
+    skos:inScheme ex:schema ;
+    skos:prefLabel "timmerman"@nl ;
+    skos:definition "Ambachtsman die hout bewerkt voor gebouwen en meubels."@nl .
+
+ex:schilder a skos:Concept ;
+    skos:inScheme ex:schema ;
+    skos:prefLabel "schilder"@nl .

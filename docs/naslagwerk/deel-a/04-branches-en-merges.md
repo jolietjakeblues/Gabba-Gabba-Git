@@ -226,3 +226,5 @@ Controlevraag: waarom geeft Git een conflict, terwijl de twee concepten niets me
 Antwoord: beide branches hebben tekst toegevoegd op dezelfde plek, onderaan het bestand. Git weet niet in welke volgorde. Dat kiest een mens.
 
 Bonus: veroorzaak een conflict op een regel die beide branches wijzigen, bijvoorbeeld de definitie van `smid`. Bekijk hoe de markeringen er dan uitzien en los het op door één van de twee te kiezen.
+
+Wil je een conflict echt oefenen? Doe de [oefening over een mergeconflict in Turtle](../oefeningen/mergeconflict-in-turtle.md).

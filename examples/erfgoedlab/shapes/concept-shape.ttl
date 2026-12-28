@@ -1,0 +1,20 @@
+@prefix ex:   <https://example.org/ambachten/> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+ex:ConceptShape a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:languageIn ( "nl" ) ;
+        sh:severity sh:Violation ;
+        sh:message "Een concept heeft minimaal één Nederlands prefLabel."@nl ;
+    ] ;
+    sh:property [
+        sh:path skos:definition ;
+        sh:minCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Een concept hoort een definitie te hebben."@nl ;
+    ] .

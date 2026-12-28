@@ -267,4 +267,4 @@ De kaart vertelt je waar de kist vandaan kwam. Wie haar maakte, weten we nog ste
 
 Waarom is een nieuwe URI voor hoefsmid veiliger dan de definitie van smid aanpassen?
 
-Antwoord: bestaande registraties verwijzen naar de URI van smid en bedoelen daarmee elke smid. Verandert de definitie, dan verandert de betekenis van al die registraties zonder dat iemand ze aanraakt. Een nieuwe URI laat de oude betekenis intact.
+Antwoord: bestaande registraties verwijzen naar de URI van smid. Welke specialisatie de registrator destijds voor ogen had, kunnen we daaruit niet afleiden. Pas je de definitie van smid aan, dan schrijf je al die registraties alsnog een specialisatie toe waarvoor bewijs kan ontbreken. Een nieuwe URI voor hoefsmid maakt een preciezere registratie mogelijk en laat de bestaande betekenis intact.

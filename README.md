@@ -76,7 +76,7 @@ Zie [CITATION.cff](CITATION.cff). GitHub toont daarmee de knop "Cite this reposi
 
 ## Status
 
-De uitvoer in het naslagwerk is deels met de hand geschreven. Hoofdstuk 1 en 2 zijn getest met `examples/erfgoedlab/controle/test-oefeningen.py`. Controleer de rest in een lege map en meld afwijkingen als issue.
+Huidige versie: **v0.9.0**. De structuur is compleet. De uitvoer in het naslagwerk is deels met de hand geschreven. Hoofdstuk 1 en 2 zijn getest met `examples/erfgoedlab/controle/test-oefeningen.py`. De rest wordt gecontroleerd in een lege map, dat is het werk voor v1.0.0. Meld afwijkingen als issue.
 
 ## Licentie
 

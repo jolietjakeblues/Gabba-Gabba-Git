@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "Verwijs naar deze handleiding met onderstaande gegevens."
 title: "Gabba Gabba Git: Git en GitHub voor data- en informatiemanagers"
+version: 0.9.0
+date-released: 2026-12-28
 authors:
   - given-names: Joop
     family-names: Vanderheiden

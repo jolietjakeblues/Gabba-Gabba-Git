@@ -17,4 +17,4 @@ Gabba Gabba Git leert Git en GitHub aan mensen die thesauri, linked data, ontolo
 
 ## Status
 
-De uitvoer in het naslagwerk is deels met de hand geschreven. Hoofdstuk 1 en 2 zijn getest. Zie de openstaande issues voor de rest.
+Huidige versie: v0.9.0. De uitvoer in het naslagwerk is deels met de hand geschreven. Hoofdstuk 1 en 2 zijn getest. Zie de openstaande issues voor de rest. Daarna volgt v1.0.0.

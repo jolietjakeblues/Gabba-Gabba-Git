@@ -112,6 +112,7 @@ Dit naslagwerk gebruikt de Git-workflowprent als basis. Een paar onderdelen op d
 - [Vertrouwelijke gegevens](extra/vertrouwelijke-gegevens.md)
 - [Thesauri naast een beheertool](extra/termennetwerk-en-poolparty.md)
 - [Semantische diffs](extra/semantische-diffs.md)
+- [Projecten en wiki](extra/projecten-en-wiki.md)
 - [Oefening: mergeconflict in Turtle](oefeningen/mergeconflict-in-turtle.md)
 - [Eindopdracht](extra/eindopdracht.md)
 - [Quiz per deel](extra/quiz.md)

@@ -11,3 +11,4 @@
 - Scripts in `examples/erfgoedlab/controle/`: `test-oefeningen.py` en `rdf-diff.py`.
 - Bewerkknop op elke pagina, CITATION.cff en licenties (CC BY 4.0 voor tekst, CC0 voor voorbeelden).
 - Voorstel voor een pull-requestcontrole in `dot-github/workflows/controle.yml`.
+- Pagina "Projecten en wiki", wikipagina's in `wiki/` en een voorbeeldbacklog met script in `project/`.

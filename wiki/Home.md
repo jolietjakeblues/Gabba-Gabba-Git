@@ -2,6 +2,8 @@
 
 *Hey! Ho! Let's Go!*
 
+**Git voor mensen die betekenis beheren.**
+
 Git en GitHub voor data- en informatiemanagers: versiebeheer, samenwerking, kwaliteitscontrole en verantwoording voor thesauri, linked data, ontologieën, queries en documentatie.
 
 De volledige handleiding staat op de website: **[Gabba Gabba Git](https://jolietjakeblues.github.io/Gabba-Gabba-Git/)**. Deze wiki is de snelle ingang: korte pagina's om iets op te zoeken.

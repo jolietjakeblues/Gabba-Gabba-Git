@@ -2,4 +2,4 @@ site/
 .venv/
 __pycache__/
 .env
-Gabba-Gabba-Git-overdracht-Codex.md
+.cache/

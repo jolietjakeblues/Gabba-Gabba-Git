@@ -43,7 +43,7 @@ nav = [
     { "Semantische diffs" = "naslagwerk/extra/semantische-diffs.md" },
     { "Eindopdracht" = "naslagwerk/extra/eindopdracht.md" },
     { "Quiz per deel" = "naslagwerk/extra/quiz.md" },
-    { "Projecten en wiki" = "naslagwerk/extra/projecten-en-wiki.md" },
+    { "De wiki" = "naslagwerk/extra/wiki.md" },
     { "Oefening: mergeconflict in Turtle" = "naslagwerk/oefeningen/mergeconflict-in-turtle.md" },
     { "Besluit 0001 Gebruik Zensical" = "naslagwerk/besluiten/0001-gebruik-zensical.md" }
   ] }

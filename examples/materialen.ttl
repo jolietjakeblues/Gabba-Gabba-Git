@@ -1,0 +1,12 @@
+@prefix ex: <https://example.org/term/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:materialen a skos:ConceptScheme ;
+    skos:prefLabel "Materialen"@nl ;
+    skos:hasTopConcept ex:baksteen .
+
+ex:baksteen a skos:Concept ;
+    skos:inScheme ex:materialen ;
+    skos:topConceptOf ex:materialen ;
+    skos:prefLabel "baksteen"@nl ;
+    skos:definition "Gebakken bouwsteen van klei."@nl .

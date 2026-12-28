@@ -1,9 +1,6 @@
-# Wijzigingen
+# Wijzigingsgeschiedenis
 
-Dit bestand volgt [Keep a Changelog](https://keepachangelog.com).
+## In ontwikkeling: v0.1.0
 
-## [Niet uitgebracht]
-
-### Toegevoegd
-- Eerste versie van het naslagwerk: overzicht, Deel A (hoofdstuk 1 tot en met 5), Deel B (hoofdstuk 6 tot en met 14) en Naslag.
-- Website met MkDocs Material en publicatie via GitHub Pages.
+- Eerste hoofdstukken, Git-workflowdiagram en fictieve SKOS-oefenbestanden.
+- GitHub Pages-configuratie.

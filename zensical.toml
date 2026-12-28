@@ -1,0 +1,18 @@
+[project]
+site_name = "Gabba Gabba Git"
+site_description = "Git en GitHub voor data- en informatiemanagers"
+site_url = "https://jolietjakeblues.github.io/Gabba-Gabba-Git/"
+repo_url = "https://github.com/jolietjakeblues/Gabba-Gabba-Git"
+nav = [
+  { "Home" = "index.md" },
+  { "Basis" = "basis.md" },
+  { "Installatie" = "installatie.md" },
+  { "Dagelijkse workflow" = "workflow.md" },
+  { "Samenwerken" = "samenwerken.md" },
+  { "Herstellen" = "herstellen.md" },
+  { "Linked data" = "linked-data.md" },
+  { "Oefeningen" = "oefeningen.md" },
+  { "Cheatsheet" = "cheatsheet.md" }
+]
+[project.theme]
+language = "nl"

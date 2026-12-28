@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "Verwijs naar dit naslagwerk met onderstaande gegevens."
-title: "Git en GitHub voor data- en informatiemanagers"
-type: software
-authors:
-  - given-names: Joop
-    family-names: Vanderheiden
-license: CC-BY-4.0
-repository-code: "https://github.com/ORGANISATIE/git-voor-datamanagers"

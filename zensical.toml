@@ -1,6 +1,6 @@
 [project]
 site_name = "Gabba Gabba Git"
-site_description = "Git en GitHub voor data- en informatiemanagers"
+site_description = "Git voor mensen die betekenis beheren. Git en GitHub voor data- en informatiemanagers"
 site_url = "https://jolietjakeblues.github.io/Gabba-Gabba-Git/"
 repo_url = "https://github.com/jolietjakeblues/Gabba-Gabba-Git"
 edit_uri = "edit/main/docs/"

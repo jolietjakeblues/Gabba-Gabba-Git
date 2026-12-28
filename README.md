@@ -2,6 +2,10 @@
 
 *Hey! Ho! Let's Go!*
 
+**Git voor mensen die betekenis beheren.**
+
+Je hoeft geen programmeur te zijn om Git te gebruiken. Wie betekenis beheert, hoort erbij.
+
 Git en GitHub voor data- en informatiemanagers. Versiebeheer, samenwerking, kwaliteitscontrole en verantwoording voor thesauri, linked data, ontologieën, queries en documentatie. Geen handleiding voor softwareontwikkelaars.
 
 [![Publiceer de website](https://github.com/jolietjakeblues/Gabba-Gabba-Git/actions/workflows/deploy.yml/badge.svg)](https://github.com/jolietjakeblues/Gabba-Gabba-Git/actions/workflows/deploy.yml)

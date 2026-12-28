@@ -2,6 +2,10 @@
 
 *Hey! Ho! Let's Go!*
 
+**Git voor mensen die betekenis beheren.**
+
+Je hoeft geen programmeur te zijn om Git te gebruiken. Wie betekenis beheert, hoort erbij.
+
 Versiebeheer is geen exclusief domein van softwareontwikkelaars. Ook data- en informatiemanagers moeten kunnen vaststellen wat is gewijzigd, wanneer, door wie en waarom.
 
 Deze handleiding leert je Git en GitHub gebruiken voor thesauri, datasets, ontologieën, queries en documentatie. Je hoeft niet te kunnen programmeren.

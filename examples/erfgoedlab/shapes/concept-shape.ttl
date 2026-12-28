@@ -7,8 +7,8 @@ ex:ConceptShape a sh:NodeShape ;
     sh:targetClass skos:Concept ;
     sh:property [
         sh:path skos:prefLabel ;
-        sh:minCount 1 ;
-        sh:languageIn ( "nl" ) ;
+        sh:qualifiedValueShape [ sh:languageIn ( "nl" ) ] ;
+        sh:qualifiedMinCount 1 ;
         sh:severity sh:Violation ;
         sh:message "Een concept heeft minimaal één Nederlands prefLabel."@nl ;
     ] ;

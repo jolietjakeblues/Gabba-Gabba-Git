@@ -166,6 +166,7 @@ Begin met weinig regels en voeg er toe als je een fout twee keer tegenkomt.
 | Regel | Shape | Ernst |
 | --- | --- | --- |
 | Elk concept heeft een prefLabel | `sh:minCount 1` op `skos:prefLabel` | Violation |
+| Minimaal één Nederlands prefLabel | `sh:qualifiedValueShape` met `sh:languageIn` en `sh:qualifiedMinCount 1` | Violation |
 | Maximaal één prefLabel per taal | `sh:uniqueLang true` | Violation |
 | Elk concept heeft een definitie | `sh:minCount 1` op `skos:definition` | Warning |
 | Concept-URI's volgen het patroon | `sh:pattern` op de IRI | Violation |
@@ -182,6 +183,45 @@ ex:UriShape a sh:NodeShape ;
 
 Heb je meer bestanden in één repository, zoals thesaurus en ontologie? Geef dan elke tag een voorvoegsel: `thesaurus-v0.1.0` en `ontologie-v0.1.0`. Dan blijft duidelijk welke versie bij welk bestand hoort.
 
+## Wat een shape wel en niet controleert
+
+Een controle die groen is, zegt minder dan je denkt. Er zijn drie lagen.
+
+| Laag | Vraag | Wie of wat controleert |
+| --- | --- | --- |
+| Syntaxis | Is het bestand geldig Turtle? | `syntaxis.py`, `riot --validate` |
+| Structuur | Voldoet de data aan de regels van de shape? | SHACL met `pyshacl` |
+| Inhoud | Is de definitie juist? Is het concept goed geplaatst? | Een mens, in de pull request |
+
+Een shape kan ook iets anders afdwingen dan je bedoelt. Een voorbeeld uit dit project. Deze regel leek te zeggen "minimaal één Nederlands prefLabel":
+
+```turtle
+sh:path skos:prefLabel ;
+sh:minCount 1 ;
+sh:languageIn ( "nl" ) ;
+sh:message "Een concept heeft minimaal één Nederlands prefLabel."@nl ;
+```
+
+`sh:languageIn` toetst elke waarde apart. De regel eist dus: alle prefLabels zijn Nederlands. Een concept met `"smid"@nl` en `"smith"@en` faalt, terwijl de melding iets anders belooft.
+
+| Concept heeft | Verwacht | Oude shape |
+| --- | --- | --- |
+| alleen een Nederlands label | goed | goed |
+| een Nederlands en een Engels label | goed | fout |
+| alleen een Engels label | fout | fout |
+
+De juiste vorm telt de Nederlandse labels:
+
+```turtle
+sh:path skos:prefLabel ;
+sh:qualifiedValueShape [ sh:languageIn ( "nl" ) ] ;
+sh:qualifiedMinCount 1 ;
+```
+
+Nu telt SHACL de waarden die aan `languageIn` voldoen. Er moet minstens één zijn. Een Engels label erbij mag.
+
+Les: test een nieuwe shape met data die moet slagen en met data die moet falen. Controleer ook of de melding klopt met wat de regel doet.
+
 ## Oefening
 
 1. Maak de ontologie en de shapes zoals hierboven.
@@ -189,6 +229,8 @@ Heb je meer bestanden in één repository, zoals thesaurus en ontologie? Geef da
 3. Voeg bij `ex:smid` een tweede Nederlandse prefLabel toe, bijvoorbeeld `"ijzersmid"@nl`. Valideer opnieuw en lees de fout.
 4. Herstel de fout en vul de definities aan.
 5. Maak `.github/workflows/valideer.yml`, push op een branch en open een pull request. Kijk of de controle groen wordt.
+
+6. Voeg bij `ex:smid` een Engels label toe: `skos:prefLabel "smith"@en`. Valideer met de shape uit `examples/erfgoedlab`. Het moet slagen. Zet dan tijdelijk de oude regel (`sh:minCount 1` met `sh:languageIn ( "nl" )`) terug en kijk wat er gebeurt.
 
 Controlevraag: waarom staan de ontologie en de shapes in aparte bestanden?
 

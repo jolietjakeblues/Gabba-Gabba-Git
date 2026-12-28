@@ -17,7 +17,7 @@ Je beheert thesauri, datasets, ontologieën of documentatie en wilt kunnen zien 
 | Onderdeel | Inhoud |
 | --- | --- |
 | [Handleiding](docs/index.md) | Acht korte pagina's: basis, installatie, workflow, samenwerken, herstellen, linked data, oefeningen, cheatsheet |
-| [Naslagwerk](docs/naslagwerk/index.md) | 14 hoofdstukken met voorbeeldcommando's, verwachte uitvoer en oefeningen, van Git-basis tot SPARQL, SKOS, SHACL, ReSpec en ETL |
+| [Naslagwerk](docs/naslagwerk/index.md) | 15 hoofdstukken met voorbeeldcommando's, verwachte uitvoer en oefeningen, van Git-basis tot SPARQL, SKOS, SHACL, ReSpec en ETL |
 | [Kies je route](docs/naslagwerk/extra/kies-je-route.md) | Welke hoofdstukken bij jouw rol passen |
 | [Eindopdracht](docs/naslagwerk/extra/eindopdracht.md) | Een concept toevoegen, een controle laten falen, repareren, reviewen en publiceren |
 | [Mergeconflict in Turtle](docs/naslagwerk/oefeningen/mergeconflict-in-turtle.md) | Een conflict veroorzaken en oplossen |

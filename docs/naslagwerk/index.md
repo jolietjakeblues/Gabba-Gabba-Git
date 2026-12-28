@@ -135,4 +135,5 @@ Dit naslagwerk gebruikt de Git-workflowprent als basis. Een paar onderdelen op d
     - [12 Markdown-documentatie](deel-b/12-markdown-documentatie.md)
     - [13 Kwaliteit en verantwoording](deel-b/13-kwaliteit-en-verantwoording.md)
     - [14 Dit naslagwerk als repository](deel-b/14-dit-naslagwerk-als-repository.md)
+    - [15 De semantische wijziging](deel-b/15-de-semantische-wijziging.md)
 - [Naslag](naslag.md)

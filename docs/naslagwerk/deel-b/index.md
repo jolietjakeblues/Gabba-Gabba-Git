@@ -11,3 +11,4 @@ In dit deel pas je Git en GitHub toe op de bestanden die jij beheert. Elk hoofds
 - [12 Markdown-documentatie](12-markdown-documentatie.md): leesbare documentatie bij je data
 - [13 Kwaliteit en verantwoording](13-kwaliteit-en-verantwoording.md): controle, eigenaarschap en herleidbaarheid
 - [14 Dit naslagwerk als repository](14-dit-naslagwerk-als-repository.md): dit naslagwerk als levend voorbeeld
+- [15 De semantische wijziging](15-de-semantische-wijziging.md): wanneer een wijziging een andere betekenis krijgt, en wie dat beoordeelt

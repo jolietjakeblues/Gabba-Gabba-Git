@@ -21,7 +21,7 @@ De volledige handleiding staat op de website: **[Gabba Gabba Git](https://joliet
 
 - [Handleiding](https://jolietjakeblues.github.io/Gabba-Gabba-Git/)
 - [Kies je route](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/extra/kies-je-route/)
-- [Naslagwerk met 14 hoofdstukken](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/)
+- [Naslagwerk met 15 hoofdstukken](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/)
 - [Eindopdracht](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/extra/eindopdracht/)
 - [Oefening: mergeconflict in Turtle](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/oefeningen/mergeconflict-in-turtle/)
 

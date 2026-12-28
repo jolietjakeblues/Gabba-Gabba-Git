@@ -32,6 +32,7 @@ nav = [
     { "12 Markdown-documentatie" = "naslagwerk/deel-b/12-markdown-documentatie.md" },
     { "13 Kwaliteit en verantwoording" = "naslagwerk/deel-b/13-kwaliteit-en-verantwoording.md" },
     { "14 Dit naslagwerk als repository" = "naslagwerk/deel-b/14-dit-naslagwerk-als-repository.md" },
+    { "15 De semantische wijziging" = "naslagwerk/deel-b/15-de-semantische-wijziging.md" },
     { "Spiekbriefje, woordenlijst en bronnen" = "naslagwerk/naslag.md" },
     { "Kies je route" = "naslagwerk/extra/kies-je-route.md" },
     { "Git met knoppen" = "naslagwerk/extra/git-met-knoppen.md" },

@@ -41,7 +41,6 @@ Results (3):
 ...
 	Severity: sh:Violation
 	Focus Node: ex:kuiper
-	Value Node: Literal("cooper", lang=en)
 	Result Path: skos:prefLabel
 	Message: Een concept heeft minimaal één Nederlands prefLabel.
 ```
@@ -114,6 +113,14 @@ Geen goedkeuring zonder antwoord op deze drie vragen.
 
 ## Stap 8: samenvoegen en publiceren
 
+Voeg eerst de pull request samen, nadat de reviewer akkoord is en de controle groen is:
+
+```
+gh pr merge --squash --delete-branch
+```
+
+Je kunt ook de knop "Squash and merge" op GitHub gebruiken. Haal daarna de nieuwe `main` op en maak de release:
+
 ```
 git switch main
 git pull
@@ -127,6 +134,7 @@ gh release create v0.2.0 --generate-notes
 - [ ] De controle faalde bij stap 3 en slaagde bij stap 4.
 - [ ] De diff in stap 5 toont precies vier toegevoegde triples.
 - [ ] De pull request is gereviewd door iemand anders.
+- [ ] De pull request is samengevoegd.
 - [ ] De release `v0.2.0` bestaat.
 
 ## Verdieping

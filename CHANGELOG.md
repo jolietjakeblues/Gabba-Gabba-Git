@@ -4,7 +4,9 @@
 
 - Eerste hoofdstukken, Git-workflowdiagram en fictieve SKOS-oefenbestanden.
 - GitHub Pages-configuratie.
-- Naslagwerk met 14 hoofdstukken en een Naslag-pagina in `docs/naslagwerk/`.
+- Naslagwerk met 15 hoofdstukken en een Naslag-pagina in `docs/naslagwerk/`.
+- Hoofdstuk 15 "De semantische wijziging" en het script `controle/zoek-ambacht.py`.
+- Shape voor het Nederlandse prefLabel gecorrigeerd en uitgelegd in hoofdstuk 9. Eindopdracht met samenvoegstap.
 - Voorbeeldmap `examples/erfgoedlab` en sjabloonrepository [erfgoedlab](https://github.com/jolietjakeblues/erfgoedlab) met thesaurus, shapes, ontologie, queries, ETL-script en controles.
 - Oefening "Mergeconflict in Turtle" met script `maak-conflict.py`.
 - Pagina's: kies je route, git met knoppen, wat nu, veelgemaakte fouten, grote bestanden, vertrouwelijke gegevens, thesauri naast een beheertool, semantische diffs, eindopdracht en quiz.

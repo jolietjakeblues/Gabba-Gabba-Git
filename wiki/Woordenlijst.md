@@ -23,3 +23,5 @@
 | SHACL | Een taal om regels voor RDF-data vast te leggen en te controleren |
 
 De volledige lijst staat in [Naslag](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/naslag/).
+
+Afkortingen, reviewtaal en bestandsextensies, plus een vertaling van wat collega's zeggen ("heb je al gepulld?"), staan op [Van repo tot PR](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/extra/jargon/).

@@ -108,6 +108,7 @@ Dit naslagwerk gebruikt de Git-workflowprent als basis. Een paar onderdelen op d
 - [Git met knoppen](extra/git-met-knoppen.md)
 - [Ik heb iets verkeerd gedaan, wat nu?](extra/wat-nu.md)
 - [Veelgemaakte fouten](extra/veelgemaakte-fouten.md)
+- [Van repo tot PR: jargon en afkortingen](extra/jargon.md)
 - [Grote bestanden en dumps](extra/grote-bestanden.md)
 - [Vertrouwelijke gegevens](extra/vertrouwelijke-gegevens.md)
 - [Thesauri naast een beheertool](extra/termennetwerk-en-poolparty.md)

@@ -23,6 +23,7 @@ Je hoeft niet alles te lezen. Kies de rol die bij je werk past. Elke route begin
 
 - [Ik heb iets verkeerd gedaan, wat nu?](wat-nu.md)
 - [Veelgemaakte fouten](veelgemaakte-fouten.md)
+- [Van repo tot PR: wat zegt die collega nou eigenlijk?](jargon.md)
 
 ## Toets jezelf
 

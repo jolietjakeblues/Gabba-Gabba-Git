@@ -18,3 +18,4 @@ Eerste complete versie. De structuur is af. De uitvoer van hoofdstuk 3 tot en me
 - Bewerkknop op elke pagina, CITATION.cff en licenties (CC BY 4.0 voor tekst, CC0 voor voorbeelden).
 - Pull-requestcontrole in `.github/workflows/controle.yml`: bouwt de site en draait de testscripts.
 - Pagina "De wiki" en wikipagina's in `wiki/`.
+- Pagina "Van repo tot PR" met jargon, afkortingen en bestandsextensies.

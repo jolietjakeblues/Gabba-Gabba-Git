@@ -79,6 +79,8 @@ De branch `herstel` wijst nu weer naar die commit. Het logboek bewaart zijn gege
 
 ## Woordenlijst
 
+Afkortingen, reviewtaal en bestandsextensies staan op [Van repo tot PR](extra/jargon.md).
+
 | Term | Betekenis |
 | --- | --- |
 | Repository | Een map met bestanden en de volledige geschiedenis ervan |

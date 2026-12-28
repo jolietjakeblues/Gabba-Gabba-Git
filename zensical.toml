@@ -38,6 +38,7 @@ nav = [
     { "Git met knoppen" = "naslagwerk/extra/git-met-knoppen.md" },
     { "Ik heb iets verkeerd gedaan, wat nu?" = "naslagwerk/extra/wat-nu.md" },
     { "Veelgemaakte fouten" = "naslagwerk/extra/veelgemaakte-fouten.md" },
+    { "Jargon en afkortingen" = "naslagwerk/extra/jargon.md" },
     { "Grote bestanden en dumps" = "naslagwerk/extra/grote-bestanden.md" },
     { "Vertrouwelijke gegevens" = "naslagwerk/extra/vertrouwelijke-gegevens.md" },
     { "Thesauri naast een beheertool" = "naslagwerk/extra/termennetwerk-en-poolparty.md" },

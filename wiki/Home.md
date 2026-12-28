@@ -15,6 +15,7 @@ De volledige handleiding staat op de website: **[Gabba Gabba Git](https://joliet
 | Snel starten | [[Snelstart]] |
 | Een commando opzoeken | [[Spiekbriefje]] |
 | Een term begrijpen | [[Woordenlijst]] |
+| Begrijpen wat een collega zegt | [Van repo tot PR](https://jolietjakeblues.github.io/Gabba-Gabba-Git/naslagwerk/extra/jargon/) |
 | Een fout herstellen | [[Veelgemaakte fouten]] |
 | Weten hoe we samenwerken | [[Werkafspraken]] |
 | Lezen waar dit project voor dient | [[Over dit project]] |
